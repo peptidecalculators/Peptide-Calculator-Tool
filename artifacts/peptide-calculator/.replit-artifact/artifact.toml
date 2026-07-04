@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Peptide Calculator"
+version = "1.0.0"
+id = "artifacts/peptide-calculator"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18471
+
+[services.development]
+run = "pnpm --filter @workspace/peptide-calculator run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/peptide-calculator", "run", "build" ]
+publicDir = "artifacts/peptide-calculator/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18471"
+BASE_PATH = "/"
