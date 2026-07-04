@@ -79,6 +79,111 @@ function PresetColumn({
   );
 }
 
+interface SyringeVisualProps {
+  units: number;
+}
+
+function SyringeVisual({ units }: SyringeVisualProps) {
+  const clamped = Math.max(0, Math.min(units, 100));
+  const barrelX = 70;
+  const barrelWidth = 830;
+  const fillWidth = (clamped / 100) * barrelWidth;
+
+  const majorTicks = Array.from({ length: 11 }, (_, i) => i * 10);
+  const minorTicks = Array.from({ length: 101 }, (_, i) => i).filter((i) => i % 10 !== 0);
+
+  return (
+    <div className="w-full max-w-2xl" data-testid="visual-syringe">
+      <svg viewBox="0 0 1000 220" className="w-full h-auto" role="img" aria-label="Syringe fill visual">
+        <line x1={0} y1={110} x2={barrelX} y2={110} stroke="#1c2733" strokeWidth={4} strokeLinecap="round" />
+
+        <rect x={barrelX - 14} y={60} width={14} height={100} rx={3} fill="#1c2733" />
+
+        <rect
+          x={barrelX}
+          y={60}
+          width={barrelWidth}
+          height={100}
+          rx={10}
+          fill="#eef2fa"
+          stroke="#1c2733"
+          strokeWidth={4}
+        />
+
+        <rect
+          x={barrelX + 2}
+          y={62}
+          width={Math.max(fillWidth - 4, 0)}
+          height={96}
+          rx={8}
+          fill="#c1cde7"
+          className="transition-all duration-500 ease-out"
+          data-testid="fill-syringe"
+        />
+
+        {minorTicks.map((tick) => (
+          <line
+            key={tick}
+            x1={barrelX + (tick / 100) * barrelWidth}
+            y1={68}
+            x2={barrelX + (tick / 100) * barrelWidth}
+            y2={tick % 5 === 0 ? 86 : 78}
+            stroke="#7c8aa0"
+            strokeWidth={1.5}
+          />
+        ))}
+
+        {majorTicks.map((tick) => (
+          <g key={tick}>
+            <line
+              x1={barrelX + (tick / 100) * barrelWidth}
+              y1={64}
+              x2={barrelX + (tick / 100) * barrelWidth}
+              y2={100}
+              stroke="#1c2733"
+              strokeWidth={2}
+            />
+            <text
+              x={barrelX + (tick / 100) * barrelWidth}
+              y={148}
+              textAnchor="middle"
+              fontSize={20}
+              fontWeight={600}
+              fill="#1c2733"
+            >
+              {tick}
+            </text>
+          </g>
+        ))}
+
+        <rect
+          x={barrelX + Math.max(fillWidth - 6, 0)}
+          y={60}
+          width={8}
+          height={100}
+          fill="#e0393e"
+          opacity={clamped > 0 ? 1 : 0}
+        />
+
+        <rect x={barrelX + barrelWidth} y={54} width={16} height={112} rx={3} fill="#1c2733" />
+        <line
+          x1={barrelX + barrelWidth + 16}
+          y1={110}
+          x2={barrelX + barrelWidth + 60}
+          y2={110}
+          stroke="#1c2733"
+          strokeWidth={10}
+          strokeLinecap="round"
+        />
+        <circle cx={barrelX + barrelWidth + 80} cy={110} r={22} fill="#3a4757" />
+      </svg>
+      <p className="mt-3 text-center text-sm font-semibold text-black/80" data-testid="text-syringe-fill">
+        Fill to {formatNumber(clamped, 1)} units
+      </p>
+    </div>
+  );
+}
+
 function useNumericField(initialPreset: number) {
   const [preset, setPreset] = useState<number | null>(initialPreset);
   const [custom, setCustom] = useState("");
@@ -227,32 +332,7 @@ function Calculator() {
                 </p>
               )}
 
-              <div className="w-full max-w-2xl">
-                <div className="relative h-16 w-full rounded-full border-2 border-black bg-white overflow-hidden">
-                  <div
-                    className="absolute inset-y-0 left-0 bg-[#c1cde7] transition-all duration-500 ease-out"
-                    style={{ width: `${results.fillPercent}%` }}
-                    data-testid="fill-syringe"
-                  />
-                  <div className="absolute inset-0 flex items-center justify-between px-4 pointer-events-none">
-                    {Array.from({ length: 11 }).map((_, i) => (
-                      <div key={i} className="h-full w-px bg-black/10" />
-                    ))}
-                  </div>
-                  <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                    <span className="text-sm font-semibold text-black/80">
-                      Fill to {formatNumber(results.units, 1)} units
-                    </span>
-                  </div>
-                </div>
-                <div className="mt-2 flex justify-between text-xs text-black/40">
-                  <span>0</span>
-                  <span>25</span>
-                  <span>50</span>
-                  <span>75</span>
-                  <span>100</span>
-                </div>
-              </div>
+              <SyringeVisual units={Math.min(results.units, 100)} />
             </div>
           )}
         </section>
