@@ -30,6 +30,16 @@ export default function ProductDetail() {
         <span className="text-black">{product.name}</span>
       </nav>
 
+      {product.image && (
+        <div className="mb-8 aspect-[3/2] w-full max-w-md overflow-hidden rounded-2xl border border-black/10 bg-[#f7f8fb]">
+          <img
+            src={product.image}
+            alt={product.imageAlt ?? `${product.name} peptide vial`}
+            className="h-full w-full object-cover"
+          />
+        </div>
+      )}
+
       <p className="text-xs font-semibold uppercase tracking-wide text-[#7c8ecf]">
         {product.category}
       </p>

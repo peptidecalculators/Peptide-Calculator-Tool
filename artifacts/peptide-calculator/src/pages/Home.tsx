@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Seo } from "@/components/Seo";
 import { PeptideCalculator } from "@/components/calculator/PeptideCalculator";
-import heroImage from "@/assets/hero-syringe.png";
+import heroImage from "@/assets/hero-cellgenic.png";
 import { products } from "@/data/products";
 import { blogPosts } from "@/data/blogPosts";
 
@@ -24,7 +24,7 @@ export default function Home() {
       <section className="relative overflow-hidden bg-[#eef1f8]">
         <img
           src={heroImage}
-          alt="Peptide vials and syringe used for research reconstitution"
+          alt="Peptide calculator research vials BPC-157, bacteriostatic water, and MOTS-c with reconstitution syringe"
           className="absolute inset-0 h-full w-full object-cover opacity-90"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-white/10 via-white/40 to-white" />

@@ -30,8 +30,19 @@ export default function Products() {
             key={p.slug}
             href={`/products/${p.slug}`}
             data-testid={`link-product-${p.slug}`}
-            className="rounded-2xl border border-black/10 bg-white p-6 hover:border-black/30 hover:shadow-sm transition-all"
+            className="overflow-hidden rounded-2xl border border-black/10 bg-white hover:border-black/30 hover:shadow-sm transition-all"
           >
+            {p.image && (
+              <div className="aspect-[3/2] w-full overflow-hidden bg-[#f7f8fb]">
+                <img
+                  src={p.image}
+                  alt={p.imageAlt ?? `${p.name} peptide vial`}
+                  loading="lazy"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+            )}
+            <div className="p-6">
             <p className="text-xs font-semibold uppercase tracking-wide text-[#7c8ecf]">
               {p.category}
             </p>
@@ -46,6 +57,7 @@ export default function Products() {
                   {s}
                 </span>
               ))}
+            </div>
             </div>
           </Link>
         ))}
