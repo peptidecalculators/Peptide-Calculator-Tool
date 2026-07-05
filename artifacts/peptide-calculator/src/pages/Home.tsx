@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Seo } from "@/components/Seo";
 import { PeptideCalculator } from "@/components/calculator/PeptideCalculator";
-import heroImage from "@/assets/hero-doctor.png";
+import heroImage from "@/assets/hero-doctor.webp";
 import { products } from "@/data/products";
 import { blogPosts } from "@/data/blogPosts";
 
@@ -26,6 +26,11 @@ export default function Home() {
           src={heroImage}
           alt="Peptide calculator research vials DSIP, GHK-Cu, and ARA-290 with reconstitution syringe and research doctor"
           className="absolute inset-0 h-full w-full object-cover opacity-90"
+          width={1600}
+          height={900}
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-white/10 via-white/40 to-white" />
         <div className="relative mx-auto max-w-5xl px-4 py-20 md:py-28 text-center">
@@ -70,6 +75,9 @@ export default function Home() {
                       src={p.image}
                       alt={p.imageAlt ?? `${p.name} peptide vial`}
                       loading="lazy"
+                      decoding="async"
+                      width={400}
+                      height={267}
                       className="h-full w-full object-cover"
                     />
                   </div>

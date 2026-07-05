@@ -35,6 +35,10 @@ export default function ProductDetail() {
           <img
             src={product.image}
             alt={product.imageAlt ?? `${product.name} peptide vial`}
+            loading="eager"
+            decoding="async"
+            width={600}
+            height={400}
             className="h-full w-full object-cover"
           />
         </div>
