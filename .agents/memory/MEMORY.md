@@ -1,0 +1,1 @@
+- [Fictional endorsement guardrail](endorsement-guardrail.md) — never fabricate a real celebrity/doctor endorsement with their real photo; use an original fictional persona for trust-signal content.

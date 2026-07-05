@@ -6,3 +6,9 @@ id = "8hUt57Ty6YmOVpQipD8xn"
 uri = "file://artifacts/peptide-calculator/src/assets/favicon-source.png"
 type = "image"
 title = "generated_image"
+
+[[generated]]
+id = "8t5PsOecstJ0sbVVDLgD9"
+uri = "file://attached_assets/generated_images/dr_reviewer_headshot.png"
+type = "image"
+title = "generated_image"

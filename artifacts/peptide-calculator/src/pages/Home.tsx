@@ -1,6 +1,8 @@
 import { Link } from "wouter";
 import { Seo } from "@/components/Seo";
 import { PeptideCalculator } from "@/components/calculator/PeptideCalculator";
+import { Reviews } from "@/components/Reviews";
+import { AuthorBio } from "@/components/AuthorBio";
 import heroImage from "@/assets/hero-doctor.webp";
 import { products } from "@/data/products";
 import { blogPosts } from "@/data/blogPosts";
@@ -118,6 +120,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Reviews />
+
+      <AuthorBio />
     </div>
   );
 }
