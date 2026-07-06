@@ -5,6 +5,7 @@ interface SeoProps {
   description: string;
   keywords?: string[];
   path?: string;
+  appendSiteName?: boolean;
 }
 
 function setMetaTag(name: string, content: string, attr: "name" | "property" = "name") {
@@ -27,9 +28,9 @@ function setLinkTag(rel: string, href: string) {
   el.setAttribute("href", href);
 }
 
-export function Seo({ title, description, keywords, path }: SeoProps) {
+export function Seo({ title, description, keywords, path, appendSiteName = true }: SeoProps) {
   useEffect(() => {
-    const fullTitle = `${title} | Peptide Calculator`;
+    const fullTitle = appendSiteName ? `${title} | Peptide Calculator` : title;
     document.title = fullTitle;
 
     setMetaTag("description", description);

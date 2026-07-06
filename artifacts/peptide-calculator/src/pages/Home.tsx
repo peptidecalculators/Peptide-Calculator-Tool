@@ -3,6 +3,7 @@ import { Seo } from "@/components/Seo";
 import { PeptideCalculator } from "@/components/calculator/PeptideCalculator";
 import { Reviews } from "@/components/Reviews";
 import { AuthorBio } from "@/components/AuthorBio";
+import { ArticleSection } from "@/components/ArticleSection";
 import heroImage from "@/assets/hero-doctor.webp";
 import { products } from "@/data/products";
 import { blogPosts } from "@/data/blogPosts";
@@ -11,8 +12,8 @@ export default function Home() {
   return (
     <div>
       <Seo
-        title="Peptide Calculator — Reconstitution & Dosing Tool"
-        description="Free peptide calculator for reconstitution and dosing. Enter dose, strength, and water volume to instantly calculate concentration, draw volume, and syringe units."
+        title="Peptide Calculator Accurate Dosage Reconstitution & Syringe Units free"
+        description="Avoid reconstitution mistakes Calculate peptide doses in seconds. Free tool for Accurate Peptide Dosage and Reconstitution"
         keywords={[
           "peptide calculator",
           "peptide reconstitution calculator",
@@ -21,6 +22,7 @@ export default function Home() {
           "bacteriostatic water calculator",
         ]}
         path="/"
+        appendSiteName={false}
       />
 
       <section className="relative overflow-hidden bg-[#eef1f8]">
@@ -120,6 +122,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <ArticleSection />
 
       <Reviews />
 
