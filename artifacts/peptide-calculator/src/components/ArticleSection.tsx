@@ -1,4 +1,5 @@
 import articleImage from "@/assets/peptide-dosage-article.webp";
+import { FaqAccordion } from "@/components/FaqAccordion";
 
 export function ArticleSection() {
   return (
@@ -258,115 +259,7 @@ export function ArticleSection() {
 
             <div>
               <h3 className="text-xl font-bold text-black mb-3">Frequently Asked Questions</h3>
-              <div className="space-y-4">
-                <div>
-                  <p className="font-semibold text-black">
-                    What is a peptide reconstitution calculator?
-                  </p>
-                  <p>
-                    It's a tool that converts your vial size, water volume, and desired dose into
-                    the exact liquid amount (in mL or syringe units) needed for a single
-                    injection.
-                  </p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">
-                    How much bacteriostatic water should I add?
-                  </p>
-                  <p>
-                    This depends on the total mg in the vial and how small you want each unit
-                    dose to be. More water creates a more dilute solution, useful for smaller,
-                    precise doses; less water creates a more concentrated one.
-                  </p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">How long does a mixed peptide last?</p>
-                  <p>
-                    Once reconstituted with bacteriostatic water, most peptides remain stable for
-                    a limited window when refrigerated. Always check the specific peptide's
-                    guidance, as stability varies by compound.
-                  </p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">Is this calculator free to use?</p>
-                  <p>Yes, no signup is required to calculate your dose.</p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">
-                    What does reconstitution mean for peptides?
-                  </p>
-                  <p>
-                    Reconstitution means mixing peptide powder with a liquid (usually
-                    bacteriostatic water) to turn it into an injectable solution.
-                  </p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">What is bacteriostatic water?</p>
-                  <p>
-                    It's sterile water with a tiny amount of benzyl alcohol added, which prevents
-                    bacterial growth. This lets you use the same vial for multiple doses safely.
-                  </p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">
-                    Can I use sterile water or saline instead?
-                  </p>
-                  <p>
-                    Sterile water works for single, immediate-use doses. Saline isn't recommended
-                    for reconstitution since it can affect peptide stability. For multi-dose
-                    vials, bacteriostatic water is the standard choice.
-                  </p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">
-                    Why does adding more water change the units I draw?
-                  </p>
-                  <p>
-                    Because units are based on volume, not just peptide amount, adding more water
-                    lowers concentration, so you need to draw a larger volume to get the same
-                    dose — meaning more units on the syringe.
-                  </p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">How many units should I draw?</p>
-                  <p>
-                    This is calculated as: (Desired dose ÷ Concentration) × 100. The simplest way
-                    is to enter your numbers in the calculator to get the exact unit mark.
-                  </p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">How do I convert between mcg and mg?</p>
-                  <p>
-                    1 mg = 1,000 mcg. To convert mg to mcg, multiply by 1,000. To convert mcg to
-                    mg, divide by 1,000.
-                  </p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">What size insulin syringe should I use?</p>
-                  <ul className="list-disc pl-5 space-y-1 mt-1">
-                    <li>Small doses → 30-unit syringe (most precise)</li>
-                    <li>Medium doses → 50-unit syringe</li>
-                    <li>Larger doses → 100-unit syringe</li>
-                  </ul>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">
-                    What if my dose is not a whole number of units?
-                  </p>
-                  <p>
-                    Round to the nearest measurable line on your syringe. If it's a large
-                    rounding gap, consider adjusting your water volume so future doses land on
-                    cleaner unit numbers.
-                  </p>
-                </div>
-                <div>
-                  <p className="font-semibold text-black">Is this calculator medical advice?</p>
-                  <p>
-                    No. It's a math tool for research and educational purposes only, not a
-                    substitute for professional medical guidance.
-                  </p>
-                </div>
-              </div>
+              <FaqAccordion />
             </div>
           </div>
         </article>

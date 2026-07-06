@@ -1,0 +1,52 @@
+What is a peptide reconstitution calculator?
+
+It's a tool that converts your vial size, water volume, and desired dose into the exact liquid amount (in mL or syringe units) needed for a single injection.
+
+How much bacteriostatic water should I add?
+
+This depends on the total mg in the vial and how small you want each unit dose to be. More water creates a more dilute solution, useful for smaller, precise doses; less water creates a more concentrated one.
+
+How long does a mixed peptide last?
+
+Once reconstituted with bacteriostatic water, most peptides remain stable for a limited window when refrigerated. Always check the specific peptide's guidance, as stability varies by compound.
+
+Is this calculator free to use?
+
+Yes, no signup is required to calculate your dose.
+
+What does reconstitution mean for peptides?
+
+Reconstitution means mixing peptide powder with a liquid (usually bacteriostatic water) to turn it into an injectable solution.
+
+What is bacteriostatic water?
+
+It's sterile water with a tiny amount of benzyl alcohol added, which prevents bacterial growth. This lets you use the same vial for multiple doses safely.
+
+Can I use sterile water or saline instead?
+
+Sterile water works for single, immediate-use doses. Saline isn't recommended for reconstitution since it can affect peptide stability. For multi-dose vials, bacteriostatic water is the standard choice.
+
+Why does adding more water change the units I draw?
+
+Because units are based on volume, not just peptide amount, adding more water lowers concentration, so you need to draw a larger volume to get the same dose — meaning more units on the syringe.
+
+How many units should I draw?
+
+This is calculated as: (Desired dose ÷ Concentration) × 100. The simplest way is to enter your numbers in the calculator to get the exact unit mark.
+
+How do I convert between mcg and mg?
+
+1 mg = 1,000 mcg. To convert mg to mcg, multiply by 1,000. To convert mcg to mg, divide by 1,000.
+
+What size insulin syringe should I use?
+
+Small doses → 30-unit syringe (most precise)
+Medium doses → 50-unit syringe
+Larger doses → 100-unit syringe
+What if my dose is not a whole number of units?
+
+Round to the nearest measurable line on your syringe. If it's a large rounding gap, consider adjusting your water volume so future doses land on cleaner unit numbers.
+
+Is this calculator medical advice?
+
+No. It's a math tool for research and educational purposes only, not a substitute for professional medical guidance.
