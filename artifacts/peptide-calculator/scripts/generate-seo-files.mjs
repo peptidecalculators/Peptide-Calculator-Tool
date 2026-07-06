@@ -7,7 +7,7 @@ const publicDir = path.resolve(__dirname, "..", "public");
 
 const domainsEnv = process.env.REPLIT_DOMAINS || process.env.REPLIT_DEV_DOMAIN || "";
 const firstDomain = domainsEnv.split(",")[0]?.trim();
-const siteUrl = firstDomain ? `https://${firstDomain}` : "https://example.com";
+const siteUrl = process.env.SITE_URL || (firstDomain ? `https://${firstDomain}` : "https://example.com");
 
 const productSlugs = [
   "bpc-157",

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://08b8f7d0-bbc7-4ec0-b7cd-367aa3a0ec7b-00-29tqw0spkp7vt.sisko.replit.dev/sitemap.xml
+Sitemap: https://peptidecalculators.us/sitemap.xml

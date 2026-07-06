@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "8hUt57Ty6YmOVpQipD8xn"
@@ -12,3 +11,9 @@ id = "8t5PsOecstJ0sbVVDLgD9"
 uri = "file://attached_assets/generated_images/dr_reviewer_headshot.png"
 type = "image"
 title = "generated_image"
+
+[[outputs]]
+id = "SGQzOW05k9hk3Vbm8skXR"
+uri = "file://artifacts/peptide-calculator/dist/peptide-calculator-production-build.zip"
+type = "unspecified"
+title = "Peptide Calculator - Production Build"
