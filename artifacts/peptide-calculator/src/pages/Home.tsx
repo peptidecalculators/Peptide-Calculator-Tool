@@ -129,8 +129,6 @@ export default function Home() {
         </div>
       </section>
 
-      <ArticleSection />
-
       <Reviews />
 
       <AuthorBio />
