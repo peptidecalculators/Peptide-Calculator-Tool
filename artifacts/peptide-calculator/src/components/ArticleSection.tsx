@@ -5,17 +5,6 @@ export function ArticleSection() {
     <section className="py-16 bg-white" data-testid="section-article">
       <div className="mx-auto max-w-3xl px-4">
         <article>
-          <header className="mb-8">
-            <h2 className="text-2xl md:text-4xl font-bold text-black leading-tight">
-              Peptide Calculator Accurate & Made Simple: Dosage, Reconstitution &amp; Syringe
-              Units
-            </h2>
-            <p className="mt-4 text-base text-black/70 leading-relaxed">
-              Avoid reconstitution mistakes: enter vial size, water, and target dose to get the
-              exact syringe units to draw. Free, no sign-up required.
-            </p>
-          </header>
-
           <img
             src={articleImage}
             alt="Innovation in biotech — peptide calculators explained, lab research and molecular science"

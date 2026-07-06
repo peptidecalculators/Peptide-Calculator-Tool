@@ -38,17 +38,21 @@ export default function Home() {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-white/10 via-white/40 to-white" />
         <div className="relative mx-auto max-w-5xl px-4 py-20 md:py-28 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-black drop-shadow-sm">
-            Peptide Calculator
+          <h1 className="text-3xl md:text-5xl font-bold tracking-tight text-black drop-shadow-sm">
+            Peptide Calculator Accurate &amp; Made Simple: Dosage, Reconstitution &amp; Syringe
+            Units
           </h1>
           <p className="mt-4 text-sm md:text-base text-black/70 max-w-xl mx-auto">
-            Enter your dose, peptide strength, and reconstitution water to calculate exactly how
-            much to draw up — instantly, and free.
+            Avoid reconstitution mistakes: enter vial size, water, and target dose to get the
+            exact syringe units to draw. Free, no sign-up required.
           </p>
         </div>
       </section>
 
       <div className="mx-auto max-w-5xl px-4 -mt-10 md:-mt-16 pb-16 relative">
+        <h2 className="text-2xl md:text-3xl font-bold text-black text-center mb-6">
+          Peptide Calculator
+        </h2>
         <PeptideCalculator />
 
         <p className="mt-8 text-center text-xs text-black/40">
@@ -56,6 +60,8 @@ export default function Home() {
           qualified professional.
         </p>
       </div>
+
+      <ArticleSection />
 
       <section className="bg-[#f7f8fb] py-16">
         <div className="mx-auto max-w-6xl px-4">
